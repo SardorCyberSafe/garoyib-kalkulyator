@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+calc_history.json
+venv/
+.venv/
